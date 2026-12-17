@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { api } from "../services/api";
 import { ListOrdered, UserCheck, Users } from "lucide-react";
+import RevenueOverview from "../components/RevenueOverview";
 
 const Dashboard = () => {
   const [dashboardData, setDashboardData] = useState(null);
@@ -89,15 +90,19 @@ const Dashboard = () => {
       {/* Grid Layout */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {/* left part */}
-        <div className="col-span-2 h-70 bg-white border border-gray-200 rounded-xl mt-8 p-6">
-          <p className="text-sm font-light uppercase">Revenue Overview</p>
+        <div className="col-span-2 h-70vh bg-white border border-gray-200 rounded-xl mt-8 p-6">
+          {/* <p className="text-sm font-light uppercase">Revenue Overview</p> */}
+          <div className="space-y-6">
+            <RevenueOverview />
+          </div>
         </div>
 
         {/* right part */}
-        <div className="col-span-1 bg-white border border-gray-200 rounded-xl mt-8 p-6">
+        <div className="col-span-1 bg-white border border-gray-200 rounded-xl mt-8 p-6 h-75">
           <p className="text-sm font-light uppercase">Recent Orders</p>
 
-          <div className="h-50 overflow-y-scroll">
+          <div className="h-50 overflow-y-scroll mt-5">
+            <div className="border-b border-gray-100"></div>
             {dashboardData.recentOrders.map((order, idx) => (
               <div
                 key={idx}

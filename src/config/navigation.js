@@ -5,6 +5,7 @@ import {
   ShoppingCart,
   UserCircle,
   Settings,
+  ListTodo,
 } from "lucide-react";
 
 export const navigation = [
@@ -32,6 +33,11 @@ export const navigation = [
         icon: ShoppingCart,
       },
       {
+        label: "To-Do List",
+        path: "/todo",
+        icon: ListTodo,
+      },
+      {
         label: "Settings",
         path: "/settings",
         icon: Settings,
@@ -55,6 +61,7 @@ export const pageTitles = {
   "/users": "Users",
   "/products": "Products",
   "/orders": "Orders",
+  "/todo": "To-Do List",
   "/settings": "Settings",
   "/profile": "Profile",
 };

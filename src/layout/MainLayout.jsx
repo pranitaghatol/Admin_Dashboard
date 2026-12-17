@@ -5,7 +5,11 @@ import Topbar from "./Topbar";
 import { navigation } from "../config/navigation";
 
 const MainLayout = () => {
-  const [showSidebar, setShowSidebar] = useState(true);
+  const [showSidebar, setShowSidebar] = useState(false);
+
+  const closeSidebar = () => {
+    setShowSidebar(false);
+  };
 
   return (
     <div className="min-h-screen bg-bg">
@@ -13,20 +17,24 @@ const MainLayout = () => {
       {showSidebar && (
         <div
           className="fixed inset-0 z-40 bg-black/50 md:hidden"
-          onClick={() => setShowSidebar(false)}
-        ></div>
+          onClick={closeSidebar}
+        />
       )}
 
       {/* Sidebar */}
-      <Sidebar showSidebar={showSidebar} navigation={navigation} />
+      <Sidebar
+        navigation={navigation}
+        showSidebar={showSidebar}
+        onClose={closeSidebar}
+      />
 
       {/* Right Area */}
-      <div className="md:ml-64 min-h-screen">
+      <div className="min-h-screen md:ml-64">
         {/* Topbar */}
         <Topbar showSidebar={showSidebar} setShowSidebar={setShowSidebar} />
 
         {/* Main Content */}
-        <main className="p-8">
+        <main className="p-4 sm:p-6 md:p-8">
           <Outlet />
         </main>
       </div>
