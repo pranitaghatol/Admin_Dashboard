@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import {
   dashboardData,
   usersData,
@@ -56,62 +55,61 @@ export const api = {
   getSettings,
   getProfile,
 };
-=======
-import {
-  dashboardData,
-  usersData,
-  productsData,
-  settingsData,
-  profileData,
-  ordersData,
-} from "../data/dummyData";
 
-const delay = (ms = 500) => {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-};
+// import {
+//   dashboardData,
+//   usersData,
+//   productsData,
+//   settingsData,
+//   profileData,
+//   ordersData,
+// } from "../data/dummyData";
 
-// Dashoard api
-const getDashboard = async () => {
-  await delay();
-  return dashboardData;
-};
+// const delay = (ms = 500) => {
+//   return new Promise((resolve) => setTimeout(resolve, ms));
+// };
 
-// User api
-const getUsers = async () => {
-  await delay();
-  return usersData.items;
-};
+// // Dashoard api
+// const getDashboard = async () => {
+//   await delay();
+//   return dashboardData;
+// };
 
-// Product api
-const getProducts = async () => {
-  await delay();
-  return productsData;
-};
+// // User api
+// const getUsers = async () => {
+//   await delay();
+//   return usersData.items;
+// };
 
-// Order api
-const getOrders = async () => {
-  await delay();
-  return ordersData;
-};
+// // Product api
+// const getProducts = async () => {
+//   await delay();
+//   return productsData;
+// };
 
-// Setting api
-const getSettings = async () => {
-  await delay();
-  return settingsData;
-};
+// // Order api
+// const getOrders = async () => {
+//   await delay();
+//   return ordersData;
+// };
 
-// Profile api
-const getProfile = async () => {
-  await delay();
-  return profileData;
-};
+// // Setting api
+// const getSettings = async () => {
+//   await delay();
+//   return settingsData;
+// };
 
-export const api = {
-  getDashboard,
-  getUsers,
-  getProducts,
-  getOrders,
-  getSettings,
-  getProfile,
-};
->>>>>>> d8c9f6ee3c74847d25f96518c151bede297a222c
+// // Profile api
+// const getProfile = async () => {
+//   await delay();
+//   return profileData;
+// };
+
+// export const api = {
+//   getDashboard,
+//   getUsers,
+//   getProducts,
+//   getOrders,
+//   getSettings,
+//   getProfile,
+// };

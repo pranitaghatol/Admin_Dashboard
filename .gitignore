@@ -7,27 +7,26 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-<<<<<<< HEAD
 
 node_modules/
 dist/
 .env
 .env.local
-
-=======
-node_modules
-dist
-dist-ssr
-*.local
->>>>>>> d8c9f6ee3c74847d25f96518c151bede297a222c
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# =======
+# node_modules
+# dist
+# dist-ssr
+# *.local
+
+
+# # Editor directories and files
+# .vscode/*
+# !.vscode/extensions.json
+# .idea
+# .DS_Store
+# *.suo
+# *.ntvs*
+# *.njsproj
+# *.sln
+# *.sw?
